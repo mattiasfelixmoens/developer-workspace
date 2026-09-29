@@ -1,0 +1,23 @@
+{
+  "name": "Project naam",
+  "build": {
+    "context": "..",
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": ["--runtime=nvidia", "--gpus=all"],
+  "customizations": {
+    "jetbrains": {
+      "plugins": [
+        "com.github.copilot",
+        "com.intellij.plugins.hcl",
+        "org.intellij.plugins.markdown",
+        "com.intellij.ideolog",
+        "com.jetbrains.plugins.python-rainbow-brackets",
+        "izhangzhihao.rainbow.brackets",
+        "com.black.fireplace",
+        "PsiViewer"
+      ],
+      "backend": "PyCharm"
+    }
+  }
+}
