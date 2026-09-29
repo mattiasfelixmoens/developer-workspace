@@ -30,18 +30,24 @@ Onderstaande software gebruik ik om te ontwikkelen.
 
 ## Pycharm
 Alle instellingen en plugins voor Pycharm.
+
 <br />
 
 ## Pandas
 1. [Opschonen in Pandas](/pandas/cleaning_tips_voor_pandas.md)
 
 <br />
+
 ## Chart DB
+
 1. [Chart DB documentatie](/chartdb/chartdb.md)
 <br />
+
 ## UV
 1. [UV documentatie](/uv/uv.md)
+
 <br />
+
 ## Dot bestanden
 1. [.zshrc](/dot-bestanden/.zshrc)
 2. [.zprofile](/dot-bestanden/.zprofile)
