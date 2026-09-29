@@ -3,7 +3,7 @@
 Een respository met scripts, code en documentatie om een fijne omgeving te creeeren waarin ik kan ontwikkelen en programmeren.
 
 
-
+<br /><br />
 
 ## Python
 1. [Setup en virtuele omgeving maken met UV](/python/setup_omgeving_python.md) 
@@ -16,7 +16,7 @@ Een respository met scripts, code en documentatie om een fijne omgeving te creee
 
 ## Docker
 1. [Docker handleiding](/docker/docker_handleiding.md)
-
+<br />
 
 ## Software
 Onderstaande software gebruik ik om te ontwikkelen.
@@ -26,22 +26,22 @@ Onderstaande software gebruik ik om te ontwikkelen.
 4. [Github](https://github.com/) (plek waar ik code opsla)
 5. [Github desktop](https://desktop.github.com/download/) (Om git commits te pushen)
 6. [ChartDB](https://github.com/mattiasmoens/docs/blob/main/howToStartChartdb.md) (om EER diagrammen te tekenen)
-
+<br />
 
 ## Pycharm
 Alle instellingen en plugins voor Pycharm.
-
+<br />
 
 ## Pandas
 1. [Opschonen in Pandas](/pandas/cleaning_tips_voor_pandas.md)
 
-
+<br />
 ## Chart DB
 1. [Chart DB documentatie](/chartdb/chartdb.md)
-
+<br />
 ## UV
 1. [UV documentatie](/uv/uv.md)
-
+<br />
 ## Dot bestanden
 1. [.zshrc](/dot-bestanden/.zshrc)
 2. [.zprofile](/dot-bestanden/.zprofile)
