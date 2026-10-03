@@ -1,9 +1,8 @@
 # Ontwikkelaarsruimte
 
-Een respository met scripts, code en documentatie om een fijne omgeving te creeeren waarin ik kan ontwikkelen en programmeren.
+Een respository met scripts, code en documentatie om een fijne omgeving te creëren waarin ik kan ontwikkelen en programmeren.
 
-
-<br /><br />
+<br />
 
 ## Python
 1. [Setup en virtuele omgeving maken met UV](/python/setup_omgeving_python.md) 
@@ -12,7 +11,6 @@ Een respository met scripts, code en documentatie om een fijne omgeving te creee
 4. [Werken met lokale variabelen](/python/werken_met_lokale_variabelen.md)
 
 <br />
-
 
 ## Docker
 1. [Docker handleiding](/docker/docker_handleiding.md)
@@ -53,3 +51,9 @@ Alle instellingen en plugins voor Pycharm.
 2. [.zprofile](/dot-bestanden/.zprofile)
 3. [.z-monokai](/dot-bestanden/.z-monokai)
 4. [bash_profile](/dot-bestanden/.bash_profile)
+
+<br>
+&nbsp;
+
+## Vragen of feedback
+Alle vragen en feedback zijn welkom via [mijn eigen website](https://mattiasfelix.com/contact). Als je verbeteringen hebt kun je bijdragen aan deze repository door het te klonen en [een pull request aan te maken](https://github.com/mattiasfelix/ontwikkelaarswerkruimte/pulls), of [door een issue in te schieten](https://github.com/mattiasfelix/ontwikkelaarswerkruimte/issues).
