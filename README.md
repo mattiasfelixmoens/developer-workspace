@@ -28,6 +28,7 @@ Onderstaande software gebruik ik om te ontwikkelen.
 
 ## Pycharm
 Alle instellingen en plugins voor Pycharm.
+1. [Pycharm keyboard shortcuts](/keyboard_shortcuts/pycharm.md)
 
 <br />
 
