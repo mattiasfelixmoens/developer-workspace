@@ -1,14 +1,14 @@
 # PyCharm Keyboard Shortcuts Cheatsheet
 
-Een handig overzicht van de belangrijkste sneltoetsen in PyCharm voor zowel Windows/Linux als macOS.
+A handy overview of the most important keyboard shortcuts in PyCharm for both Windows/Linux and macOS.
 
-## Legenda
+## Legend
 * **Mac:** `Cmd` ($\⌘$), `Opt` ($\⌥$), `Ctrl` ($\Control$), `Shift` ($\⇧$)
 * **Windows / Linux:** `Ctrl`, `Alt`, `Shift`
 
 ---
 
-## 1. Algemeen & Zoeken
+## 1. General & Search
 
 | Actie | Windows / Linux | Mac |
 | :--- | :--- | :--- |
@@ -22,7 +22,7 @@ Een handig overzicht van de belangrijkste sneltoetsen in PyCharm voor zowel Wind
 
 ---
 
-## 2. Navigatie
+## 2. Navigate
 
 | Actie | Windows / Linux | Mac |
 | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ Een handig overzicht van de belangrijkste sneltoetsen in PyCharm voor zowel Wind
 
 ---
 
-## 3. Code Bewerken & Schrijven
+## 3. Writing Code
 
 | Actie | Windows / Linux | Mac |
 | :--- | :--- | :--- |
@@ -63,7 +63,7 @@ Een handig overzicht van de belangrijkste sneltoetsen in PyCharm voor zowel Wind
 
 ---
 
-## 5. Uitvoeren & Debuggen
+## 5. Run & Debug
 
 | Actie | Windows / Linux | Mac |
 | :--- | :--- | :--- |
@@ -77,7 +77,7 @@ Een handig overzicht van de belangrijkste sneltoetsen in PyCharm voor zowel Wind
 
 ---
 
-## 6. Scherm & Tool Windows
+## 6. Windows
 
 | Actie | Windows / Linux | Mac |
 | :--- | :--- | :--- |

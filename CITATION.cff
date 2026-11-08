@@ -1,14 +1,14 @@
 cff-version: 1.0.0
-message: "Als je mijn ontwikkelaarswerkruimte wilt gebruiken, kun je het als volgt citeren."
-title: "Ontwikkelaarswerkruimte, scripts, code en documentatie om een fijne omgeving te creëren waarin je kan ontwikkelen en programmeren."
-abstract: "Ontwikkelaarswerkruimte, scripts, code en documentatie om een fijne omgeving te creëren waarin je kan ontwikkelen en programmeren."
-date-released: 2026-10-03
+message: "If you would like to use my developer workspace, you can cite it as follows."
+Title: "Developer workspace, scripts, code, and documentation to create an environment for development and programming."
+abstract: "Developer workspace, scripts, code, and documentation to create an environment for development and programming."
+date-released: 2026-11-08
 authors:
   - family-names: "Moens"
     given-names: "Mattias Felix"
 license: "Apache-2.0"
 url: "https://mattiasfelix.com"
-repository-code: "https://github.com/mattiasfelix/ontwikkelaarswerkruimte"
+repository-code: "https://github.com/mattiasfelix/developer-workspace"
 keywords:
   - dotfiles
   - python

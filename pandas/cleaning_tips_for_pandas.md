@@ -1,12 +1,13 @@
-# Allerlei handige cleaning tips voor Pandas
+# Various handy cleaning tips for Pandas
 
-### Verander column in datum veld
+## Change column in date field
+
 ````
-# Change datatype geboortedatum
-df["geboortedatum"] = pd.to_datetime(df["geboortedatum
+# Change datatype birthdate
+df["birthdate"] = pd.to_datetime(df["birthdate"])
 ````
 
-### Vervang waardes in column
+## Change values in column
 ````
 # Method A: Replace a single value
 df['Status'] = df['Status'].replace('Pending', 'In Progress')
@@ -15,14 +16,15 @@ df['Status'] = df['Status'].replace('Pending', 'In Progress')
 df['Status'] = df['Status'].replace({'Approved': 'Yes', 'Rejected': 'No'})
 ````
 
-### Columen verwijderen
+## Remove Columns
+
 ````
-# Kolom verwijderen en een nieuw DataFrame opslaan
+# Remove a column and save a new DataFrame
 df_nieuw = df.drop('kolomnaam', axis=1)
 
-# OF: Wijzig direct het huidige DataFrame (inplace=True)
+# OR: Modify the current DataFrame directly (inplace=True)
 df.drop('kolomnaam', axis=1, inplace=True)
 
-# Meerdere kolommen tegelijk verwijderen
+# Deleting multiple columns at once
 df.drop(['kolomnaam1', 'kolomnaam2'], axis=1, inplace=True)
 ````

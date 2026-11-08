@@ -5,15 +5,15 @@ A repository containing scripts, code, and documentation to create a environment
 <br />
 
 ## Python
-1. [Setting up and creating a virtual environment with UV](/python/setup_omgeving_python.md) 
-2. [Check packages and version requirements](/python/check_juiste_omgeving.ipynb) 
-3. [Install new versions of required or missing packages](/python/installeer_python_pakketten.md)
-4. [Working with local variables](/python/werken_met_lokale_variabelen.md)
+1. [Setting up and creating a virtual environment with UV](/python/setup_virtual_environment_python.md) 
+2. [Check packages and version requirements](/python/check_packages_and_version_requirements.ipynb) 
+3. [Install new versions of required or missing packages](/python/install_required_or_missing_python_packages.md)
+4. [Working with local variables](/python/working_with_local_variables.md)
 
 <br />
 
 ## Docker
-1. [Docker manual](/docker/docker_handleiding.md)
+1. [Docker manual](/docker/docker_manual.md)
 <br />
 
 ## Software
@@ -53,3 +53,6 @@ All settings and plugins for Pycharm.
 3. [.z-monokai](/dot-bestanden/.z-monokai)
 4. [bash_profile](/dot-bestanden/.bash_profile)
 4. [bash_profile](/dot-bestanden/.bash_profile)
+
+## Contact
+This developer workspace was created for my own personal use, but perhaps others will find it useful too. It is a work in progress. Apps, tools, and versions change. If you spot any errors or have suggestions for additions, please let me know. You can always [open an issue](https://github.com/mattiasfelix/developer-workspace/issues/) or [get in touch via my website](https://mattiasfelix.com/contact).

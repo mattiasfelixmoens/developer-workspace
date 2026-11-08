@@ -2,7 +2,7 @@
 
 [Github link](https://github.com/chartdb/chartdb)
 
-## Installatie
+## Install
 1. Go to the folder (in apps)
 2. run the commands
 

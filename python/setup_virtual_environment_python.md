@@ -1,6 +1,6 @@
-# Python setup voor virtuele omgeving
+# Python virtual environment setup
 
-**1. Installeer uv**
+**1. Install uv**
 
 ```bash
 pip install uv
@@ -8,7 +8,7 @@ pip install uv
 
 <br>
 
-**2. Maak een virtuele omgeving**
+**2. Create a virtual environment**
 
 ```bash
 uv venv --python=python3.10
@@ -16,7 +16,7 @@ uv venv --python=python3.10
 
 <br>
 
-**3. Activeer de virtuele omgeving**
+**3. Activate the virtual environment**
 
 MacOS
 ```bash

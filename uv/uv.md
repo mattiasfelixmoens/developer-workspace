@@ -3,7 +3,7 @@
 [Github link](https://github.com/astral-sh/uv)
 [Documentatie](https://docs.astral.sh/uv/)
 
-## Installeren
+## Install
 
 **macOS en Linux**<br />
 ```
@@ -24,12 +24,12 @@ pip install uv
 
 ## Werken met UV
 
-**Maak een project aan**
+**Create new project**
 ```
 uv init example
 ```
 
-**Voeg Python modules toe**
+**Add Python package**
 ```
 uv add pandas
 ```

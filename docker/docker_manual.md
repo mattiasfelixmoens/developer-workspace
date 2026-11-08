@@ -1,14 +1,15 @@
-# 🐳 Docker handleiding
+# Docker manual
 
-Code en tips hoe ik goed met Docker kan werken.
+Code and tips on how to work effectively with Docker.
 
-### Docker termonologie
+
+## Docker terminology
 1. ```docker compose build --no-cache```
 2. ```docker compose up -d```
 3. ```docker compose logs -f airflow-webserver```
 
 
-### Docker starten
+## Start Docker
 1. Move the `.devcontainer` folder from `setup/03_optional-docker-environment/` to the current directory (project root).
 
 ```bash
@@ -17,7 +18,7 @@ mv setup/03_optional-docker-environment/.devcontainer ./
 
 2. In Docker Desktop, make sure that **_desktop-linux_ builder** is running and will be used to build the Docker container (see _Docker Desktop_ -> _Change settings_ -> _Builders_ -> _desktop-linux_ -> _..._ -> _Use_)
 
-5. Type `code .` in the terminal to open the project in VS Code. Alternatively, you can launch VS Code and select the project to open from the UI.
+3. Type `code .` in the terminal to open the project in VS Code. Alternatively, you can launch VS Code and select the project to open from the UI.
 
 6. Install the **Remote Development** extension from the VS Code _Extensions_ menu on the left-hand side.
 
