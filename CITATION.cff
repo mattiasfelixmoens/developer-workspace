@@ -7,8 +7,8 @@ authors:
   - family-names: "Moens"
     given-names: "Mattias Felix"
 license: "Apache-2.0"
-url: "https://mattiasfelix.com"
-repository-code: "https://github.com/mattiasfelix/developer-workspace"
+url: "https://mattiasfelixmoens.com"
+repository-code: "https://github.com/mattiasfelixmoens/developer-workspace"
 keywords:
   - dotfiles
   - python

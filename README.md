@@ -29,4 +29,4 @@ I use the software below for development.
 <br />
 
 ## Contact
-This developer workspace was created for my own personal use, but perhaps others will find it useful too. It is a work in progress. Apps, tools, and versions change. If you spot any errors or have suggestions for additions, please let me know. You can always [open an issue](https://github.com/mattiasfelix/developer-workspace/issues/) or [get in touch via my website](https://mattiasfelix.com/contact).
+This developer workspace was created for my own personal use, but perhaps others will find it useful too. It is a work in progress. Apps, tools, and versions change over time. If you spot any errors or have suggestions for additions, please let me know. You can always [open an issue](https://github.com/mattiasfelixmoens/developer-workspace/issues/) or [get in touch via my website](https://mattiasfelixmoens.com/contact).
